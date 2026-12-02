@@ -98,6 +98,14 @@ Va pnfr vs sbetrg zl cnffjbeq V unir gb tb gb /gur_erny_frperg_qve naq sbyybj qv
 
 ### sheldon 网页登录
 
+我们访问这个目录，发现了一个很常见的登录框，那么我们采取的方法是暴力枚举。
+
+![login1](../vulnhubScreenShot/渗透常见工具的使用/IMG-20261202111448397.png)
+
+![login2](../vulnhubScreenShot/渗透常见工具的使用/IMG-20261202111437562.png)
+
+
+
 ```
 crunch 8 8 -t @@@train -o words.txt
 ```
